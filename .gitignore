@@ -1,0 +1,24 @@
+# Secrets & configuration locale
+.env
+local.settings.json
+
+# Cache & base de données locale
+sensor_cache.db
+__pycache__/
+*.py[cod]
+
+# Préférences utilisateur locales
+user_prefs.json
+
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

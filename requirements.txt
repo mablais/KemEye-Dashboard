@@ -1,0 +1,19 @@
+# Sensor Dashboard — Dépendances
+# Python >= 3.9 requis (zoneinfo)
+# Python >= 3.12 recommandé
+
+# Azure
+azure-data-tables>=12.4.0
+azure-core>=1.26.0
+
+# Dashboard
+dash>=2.18.0
+plotly>=5.24.0
+
+# Données
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilitaires
+python-dotenv>=1.0.0
+gunicorn>=21.0.0        # Production (Docker/Azure Container Apps)
